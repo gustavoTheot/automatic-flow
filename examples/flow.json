@@ -1,0 +1,23 @@
+{
+  "commands": {
+    "lint": "",
+    "typecheck": "",
+    "test": "",
+    "build": ""
+  },
+  "preview": {
+    "start": "",
+    "note": "como ver uma tela ou chamada com dados inventados"
+  },
+  "delivery": {
+    "procedure": "branch, commit, PR, quem faz merge e quando; o que o merge dispara"
+  },
+  "environments": [
+    { "name": "staging", "procedure": "passos exatos de deploy e como conferir" },
+    { "name": "prod", "procedure": "passos exatos, aprovações e armadilhas", "production": true }
+  ],
+  "regressionSuites": [],
+  "context": ".claude/contexto",
+  "testPathRegex": "",
+  "agents": { "executor": "executor", "testador": "testador" }
+}
